@@ -1,1348 +1,1696 @@
 {
-	"assets": [
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Fisk Train",
-			"title": "",
-			"scene": "sea",
-			"id": "content-d1b2090f-f2ad-49fa-bbc7-4ec64957680b",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-d1b2090f-f2ad-49fa-bbc7-4ec64957680b.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-d1b2090f-f2ad-49fa-bbc7-4ec64957680b.mp4",
-			"pointsOfInterest": {
-				"0": "A huge school of Yellowtail Snapper fish gather in formation."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Color on Parade",
-			"title": "",
-			"scene": "sea",
-			"id": "content-91fbd4d1-6ec9-4593-a7ac-f60a6ce76f3f",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-91fbd4d1-6ec9-4593-a7ac-f60a6ce76f3f.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-91fbd4d1-6ec9-4593-a7ac-f60a6ce76f3f.mp4",
-			"pointsOfInterest": {
-				"0": "Tropical colorful fish gather in schools and unique formations."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Jack Formatics",
-			"title": "",
-			"scene": "sea",
-			"id": "content-07bdc4a2-e78d-4654-8654-43535af8c250",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-07bdc4a2-e78d-4654-8654-43535af8c250.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-07bdc4a2-e78d-4654-8654-43535af8c250.mp4",
-			"pointsOfInterest": {
-				"0": "Bigeye Jack fish swim in formations in clear tropical waters."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Massive Fish School",
-			"title": "",
-			"scene": "sea",
-			"id": "content-eb587210-bad9-4007-b812-9c3ca0eea447",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-eb587210-bad9-4007-b812-9c3ca0eea447.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-eb587210-bad9-4007-b812-9c3ca0eea447.mp4",
-			"pointsOfInterest": {
-				"0": "Thousands of Bigeye Jack fish gather in unique formations."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Band of Jacks",
-			"title": "",
-			"scene": "sea",
-			"id": "content-cf158e88-0e98-46a7-9d1c-1d9e47d76475",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-cf158e88-0e98-46a7-9d1c-1d9e47d76475.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-cf158e88-0e98-46a7-9d1c-1d9e47d76475.mp4",
-			"pointsOfInterest": {
-				"0": "Bigeye Jack fish swim in formations in clear tropical waters."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Sardine Bait Balls",
-			"title": "",
-			"scene": "sea",
-			"id": "content-094ad2b1-07ec-40e4-8603-0f4e265d66a8",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-094ad2b1-07ec-40e4-8603-0f4e265d66a8.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-094ad2b1-07ec-40e4-8603-0f4e265d66a8.mp4",
-			"pointsOfInterest": {
-				"0": "Thousands of sardines swarm into bait balls to protect themselves from predators."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Fish Tower",
-			"title": "",
-			"scene": "sea",
-			"id": "content-ff0ab38d-d878-47cd-9499-7e2df0ada55b",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-ff0ab38d-d878-47cd-9499-7e2df0ada55b.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-ff0ab38d-d878-47cd-9499-7e2df0ada55b.mp4",
-			"pointsOfInterest": {
-				"0": "A huge tower of fish swim together in the deep blue waters of Cabo Pulmo, Mexico."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Sardine Hunters",
-			"title": "",
-			"scene": "sea",
-			"id": "content-f5a26b43-4b28-420c-a4a3-05b011f22546",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-f5a26b43-4b28-420c-a4a3-05b011f22546.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-f5a26b43-4b28-420c-a4a3-05b011f22546.mp4",
-			"pointsOfInterest": {
-				"0": "Blue Striped Marlin and a Bryde's Whale hunt for sardines in Magdalena Bay."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Magdalena Bay Sea Cliffs",
-			"title": "",
-			"scene": "beach",
-			"id": "content-6baf8f6b-0fcc-48c6-8d2f-7a72d8ab0166",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-6baf8f6b-0fcc-48c6-8d2f-7a72d8ab0166.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-6baf8f6b-0fcc-48c6-8d2f-7a72d8ab0166.mp4",
-			"pointsOfInterest": {
-				"0": "Ocean waves crash on the steep sea cliffs of Magdalena Bay of Mexico."
-			}
-		},
-		{
-			"timeOfDay": "sunset",
-			"accessibilityLabel": "Magdalena Bay Sunset",
-			"title": "",
-			"scene": "sea",
-			"id": "content-82f845c1-85ae-4eba-b57a-7860f1e8e998",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-82f845c1-85ae-4eba-b57a-7860f1e8e998.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-82f845c1-85ae-4eba-b57a-7860f1e8e998.mp4",
-			"pointsOfInterest": {
-				"0": "The sun sets over the clear blue waters of Magdalena Bay, Mexico."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Mangroves Meet Ocean",
-			"title": "",
-			"scene": "beach",
-			"id": "content-ac8b4de6-cc05-442e-aa2f-33a2ec8f92f7",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-ac8b4de6-cc05-442e-aa2f-33a2ec8f92f7.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-ac8b4de6-cc05-442e-aa2f-33a2ec8f92f7.mp4",
-			"pointsOfInterest": {
-				"0": "Mangroves surround a sea of dunes with the sparkling ocean nearby."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "The Arch of Cabo San Lucas",
-			"title": "",
-			"scene": "sea",
-			"id": "content-af6685b8-c7fe-44c5-865f-223e7cca26b4",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-af6685b8-c7fe-44c5-865f-223e7cca26b4.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-af6685b8-c7fe-44c5-865f-223e7cca26b4.mp4",
-			"pointsOfInterest": {
-				"0": "Flying around the famous landmark The Arch of Cabo San Lucas."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Beach from Above",
-			"title": "",
-			"scene": "beach",
-			"id": "content-daf38cfa-0974-4c64-b332-8812cf8c831c",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-daf38cfa-0974-4c64-b332-8812cf8c831c.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-daf38cfa-0974-4c64-b332-8812cf8c831c.mp4",
-			"pointsOfInterest": {
-				"0": "Flying around the famous landmark The Arch of Cabo San Lucas."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Cabo Pulmo Beaches",
-			"title": "",
-			"scene": "beach",
-			"id": "content-f82d75b8-94e1-429d-bdb7-0db5c9fd9725",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-f82d75b8-94e1-429d-bdb7-0db5c9fd9725.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-f82d75b8-94e1-429d-bdb7-0db5c9fd9725.mp4",
-			"pointsOfInterest": {
-				"0": "Crystal blue waves crash on Cabo Pulmo’s shores, framed by green coastal hills."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Sea Lion Games",
-			"title": "",
-			"scene": "sea",
-			"id": "content-447b1a9e-53f3-459c-a5cf-dbb717e3d010",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-447b1a9e-53f3-459c-a5cf-dbb717e3d010.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-447b1a9e-53f3-459c-a5cf-dbb717e3d010.mp4",
-			"pointsOfInterest": {
-				"0": "A young sea lion plays with a sinking coral piece inside a safe rookery cave."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Chasing Mackerel",
-			"title": "",
-			"scene": "sea",
-			"id": "content-7a0c7986-cbf4-42a4-8673-b2402f5afc82",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-7a0c7986-cbf4-42a4-8673-b2402f5afc82.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-7a0c7986-cbf4-42a4-8673-b2402f5afc82.mp4",
-			"pointsOfInterest": {
-				"0": "Sea lions chase Mackerel bait balls in the deep waters near Magdalena Bay, Mexico."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "We Are Family",
-			"title": "",
-			"scene": "sea",
-			"id": "content-90eef1c7-9c5d-42d9-a563-993b7d756846",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-90eef1c7-9c5d-42d9-a563-993b7d756846.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-90eef1c7-9c5d-42d9-a563-993b7d756846.mp4",
-			"pointsOfInterest": {
-				"0": "A family of sea lions take a break from hunting and playfully swim together."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Sea Lion Paradise",
-			"title": "",
-			"scene": "sea",
-			"id": "content-fada2d8c-130e-4000-967e-368559c6cc8e",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-fada2d8c-130e-4000-967e-368559c6cc8e.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-fada2d8c-130e-4000-967e-368559c6cc8e.mp4",
-			"pointsOfInterest": {
-				"0": "Thousands of fish make their homes in a sea lion rookery."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Parting the Fish Curtain",
-			"title": "",
-			"scene": "sea",
-			"id": "content-f9370703-48ca-447c-905e-234d1a51a0df",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-f9370703-48ca-447c-905e-234d1a51a0df.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-f9370703-48ca-447c-905e-234d1a51a0df.mp4",
-			"pointsOfInterest": {
-				"0": "Sea Lions and large fish swim through massive schools of smaller fish."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Soda lake bloom",
-			"title": "",
-			"scene": "nature",
-			"id": "content-29ee9e04-4562-43f0-8670-d9ed842615d1",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-29ee9e04-4562-43f0-8670-d9ed842615d1.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-29ee9e04-4562-43f0-8670-d9ed842615d1.mp4",
-			"pointsOfInterest": {
-				"0": "Spring wildflowers bloom alongside Soda Lake in central California."
-			}
-		},
-		{
-			"timeOfDay": "sunrise",
-			"accessibilityLabel": "Morning mist",
-			"title": "",
-			"scene": "nature",
-			"id": "content-8dd41619-4b4d-4077-aa02-5ad62a658f7d",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-8dd41619-4b4d-4077-aa02-5ad62a658f7d.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-8dd41619-4b4d-4077-aa02-5ad62a658f7d.mp4",
-			"pointsOfInterest": {
-				"0": "Morning mist breaks over the California coastline."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Carizzo wildflowers",
-			"title": "",
-			"scene": "nature",
-			"id": "content-d372544f-388a-4811-8f12-1ad3d01f48b2",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-d372544f-388a-4811-8f12-1ad3d01f48b2.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-d372544f-388a-4811-8f12-1ad3d01f48b2.mp4",
-			"pointsOfInterest": {
-				"0": "Wildflowers ripple in the wind across California’s Carrizo Plain."
-			}
-		},
-		{
-			"timeOfDay": "sunrise",
-			"accessibilityLabel": "Trona sunrise and beachside blooms",
-			"title": "",
-			"scene": "nature",
-			"id": "content-dae24c2f-97d6-4ef1-8c94-e4b5e6d57544",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-dae24c2f-97d6-4ef1-8c94-e4b5e6d57544.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-dae24c2f-97d6-4ef1-8c94-e4b5e6d57544.mp4",
-			"pointsOfInterest": {
-				"0": "The sun rises over a wildflower-covered desert at California’s Trona Pinnacles."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Northern Fjords of Norway",
-			"title": "",
-			"scene": "nature",
-			"id": "content-aa6726c3-9b24-4e1b-8e74-46a061385087",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-aa6726c3-9b24-4e1b-8e74-46a061385087.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-aa6726c3-9b24-4e1b-8e74-46a061385087.mp4",
-			"pointsOfInterest": {
-				"0": "Flying over the majestic fjords of northern Norway."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Lofoten Islands",
-			"title": "",
-			"scene": "nature",
-			"id": "content-32bfa054-b5bb-48a3-b05f-e3024057abe1",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-32bfa054-b5bb-48a3-b05f-e3024057abe1.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-32bfa054-b5bb-48a3-b05f-e3024057abe1.mp4",
-			"pointsOfInterest": {
-				"0": "The many small islands that make up the beautiful Lofoten archipelago."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Zebras",
-			"title": "",
-			"scene": "nature",
-			"id": "content-efa40377-381b-49b2-a3cb-cae70093fc34",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-efa40377-381b-49b2-a3cb-cae70093fc34.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-efa40377-381b-49b2-a3cb-cae70093fc34.mp4",
-			"pointsOfInterest": {
-				"0": "A herd of zebras graze on grass and socialize on the African savannah."
-			}
-		},
-		{
-			"timeOfDay": "sunset",
-			"accessibilityLabel": "Elephant Sunset",
-			"title": "",
-			"scene": "nature",
-			"id": "content-22b4f764-b0b9-41bc-b02a-4543139ed365",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-22b4f764-b0b9-41bc-b02a-4543139ed365.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-22b4f764-b0b9-41bc-b02a-4543139ed365.mp4",
-			"pointsOfInterest": {
-				"0": "An elephant grazes on marsh grass the sun sets behind it."
-			}
-		},
-		{
-			"timeOfDay": "sunrise",
-			"accessibilityLabel": "Dawn and Dust",
-			"title": "",
-			"scene": "nature",
-			"id": "content-02f6361d-390c-4015-a06d-e92bf6d727aa",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-02f6361d-390c-4015-a06d-e92bf6d727aa.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-02f6361d-390c-4015-a06d-e92bf6d727aa.mp4",
-			"pointsOfInterest": {
-				"0": "The sun rises and the bust blows on epic nature scenes on the African savannah."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Friends On The Savannah",
-			"title": "",
-			"scene": "nature",
-			"id": "content-adeb362a-47c2-475c-b5c5-37879c0a6dfc",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-adeb362a-47c2-475c-b5c5-37879c0a6dfc.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-adeb362a-47c2-475c-b5c5-37879c0a6dfc.mp4",
-			"pointsOfInterest": {
-				"0": "Animal friends groom each other, eat together, and just hand out for the company."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "The Big 5 of Africa",
-			"title": "",
-			"scene": "nature",
-			"id": "content-bfd4ffc6-0901-44dc-b939-da5f3e958eaa",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-bfd4ffc6-0901-44dc-b939-da5f3e958eaa.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-bfd4ffc6-0901-44dc-b939-da5f3e958eaa.mp4",
-			"pointsOfInterest": {
-				"0": "Africa's most famous and iconic animals."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Elephants Down By The River",
-			"title": "",
-			"scene": "nature",
-			"id": "content-5853ae03-cf6e-4087-ad46-670ef0b225f2",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-5853ae03-cf6e-4087-ad46-670ef0b225f2.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-5853ae03-cf6e-4087-ad46-670ef0b225f2.mp4",
-			"pointsOfInterest": {
-				"0": "A large herd of elephants enjoy bathing and drinking in the river."
-			}
-		},
-		{
-			"timeOfDay": "sunset",
-			"accessibilityLabel": "Baboons",
-			"title": "",
-			"scene": "nature",
-			"id": "content-ed1551b4-1a65-4706-922b-1844fa2c85c7",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-ed1551b4-1a65-4706-922b-1844fa2c85c7.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-ed1551b4-1a65-4706-922b-1844fa2c85c7.mp4",
-			"pointsOfInterest": {
-				"0": "Baboons run, play, climb, and groom each other as the sun sets on Namibia."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Relaxing Lions",
-			"title": "",
-			"scene": "nature",
-			"id": "content-dacdbc4b-3132-4685-a9d1-8478488c8bb4",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-dacdbc4b-3132-4685-a9d1-8478488c8bb4.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-dacdbc4b-3132-4685-a9d1-8478488c8bb4.mp4",
-			"pointsOfInterest": {
-				"0": "Lions rest in the shade by day, saving energy for their nightly hunt."
-			}
-		},
-		{
-			"timeOfDay": "sunset",
-			"accessibilityLabel": "Flamingo Bay",
-			"title": "",
-			"scene": "nature",
-			"id": "content-98701494-85bf-4b51-90af-a60921221de8",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-98701494-85bf-4b51-90af-a60921221de8.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-98701494-85bf-4b51-90af-a60921221de8.mp4",
-			"pointsOfInterest": {
-				"0": "Flamingos gather in salty ponds near the ocean in Namibia."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Victoria Falls",
-			"title": "",
-			"scene": "nature",
-			"id": "content-583ab8d7-e2d2-4237-9dba-d27b09e3ac34",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-583ab8d7-e2d2-4237-9dba-d27b09e3ac34.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-583ab8d7-e2d2-4237-9dba-d27b09e3ac34.mp4",
-			"pointsOfInterest": {
-				"0": "Victoria Falls, one of the world’s natural wonders, cascades amid lush jungle."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Dunes Of Sossuvlei",
-			"title": "",
-			"scene": "nature",
-			"id": "content-e09fee49-492e-4c84-87ab-16101cc7a8fd",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-e09fee49-492e-4c84-87ab-16101cc7a8fd.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-e09fee49-492e-4c84-87ab-16101cc7a8fd.mp4",
-			"pointsOfInterest": {
-				"0": "The desert sands pile into incredible dunes at Sossuvlei, Namibia."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Namibia Landscapes",
-			"title": "",
-			"scene": "nature",
-			"id": "content-ee377c5d-2076-4279-843e-f5163e4703a3",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-ee377c5d-2076-4279-843e-f5163e4703a3.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-ee377c5d-2076-4279-843e-f5163e4703a3.mp4",
-			"pointsOfInterest": {
-				"0": "Diverse and expansive landscapes unfold throughout the country of Namibia."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Okavango From The Air",
-			"title": "",
-			"scene": "nature",
-			"id": "content-b3f2b993-31fd-4dea-b8d5-52f048be01e9",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-b3f2b993-31fd-4dea-b8d5-52f048be01e9.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-b3f2b993-31fd-4dea-b8d5-52f048be01e9.mp4",
-			"pointsOfInterest": {
-				"0": "Colorful landscapes unfold on the spectacular Okavango Delta."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Spitzkoppe Peak",
-			"title": "",
-			"scene": "nature",
-			"id": "content-9f2ce803-dda4-4974-a7ed-7003da8c599b",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-9f2ce803-dda4-4974-a7ed-7003da8c599b.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-9f2ce803-dda4-4974-a7ed-7003da8c599b.mp4",
-			"pointsOfInterest": {
-				"0": "Spitzkoppe Peak rises out of the otherwise flat Namibian desert."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Coastal Sand Dunes",
-			"title": "",
-			"scene": "nature",
-			"id": "content-c36dc382-9f10-4e77-b766-1e35b21eda19",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-c36dc382-9f10-4e77-b766-1e35b21eda19.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-c36dc382-9f10-4e77-b766-1e35b21eda19.mp4",
-			"pointsOfInterest": {
-				"0": "Along the coast of Namibia, sand dunes rise and fall in unique shapes and patterns."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "African Wildlife Icons",
-			"title": "",
-			"scene": "nature",
-			"id": "content-be105994-60f3-4db2-91cb-284eb96ce9cc",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-be105994-60f3-4db2-91cb-284eb96ce9cc.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-be105994-60f3-4db2-91cb-284eb96ce9cc.mp4",
-			"pointsOfInterest": {
-				"0": "Some of Africa's most iconic animals in some of nature's most beautiful places."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Elastic Gradients: Rhythm Motion",
-			"title": "",
-			"scene": "patterns",
-			"id": "content-36e9f743-c256-45b9-a63b-82654e1c5b42",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-36e9f743-c256-45b9-a63b-82654e1c5b42.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-36e9f743-c256-45b9-a63b-82654e1c5b42.mp4",
-			"pointsOfInterest": {
-				"0": "A hypnotic composition of elastic ribbons that transform through time and space."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Elastic Gradients: Invigoration Motion",
-			"title": "",
-			"scene": "patterns",
-			"id": "content-2f3ab81b-7375-4265-b71f-0202059420b9",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-2f3ab81b-7375-4265-b71f-0202059420b9.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-2f3ab81b-7375-4265-b71f-0202059420b9.mp4",
-			"pointsOfInterest": {
-				"0": "A hypnotic composition of elastic ribbons that transform through time and space."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Elastic Gradients: Focus Motion",
-			"title": "",
-			"scene": "patterns",
-			"id": "content-e854de73-a53f-490a-a9c8-cf84396982eb",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-e854de73-a53f-490a-a9c8-cf84396982eb.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-e854de73-a53f-490a-a9c8-cf84396982eb.mp4",
-			"pointsOfInterest": {
-				"0": "A hypnotic composition of elastic ribbons that transform through time and space."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Elastic Gradients: Bliss Motion",
-			"title": "",
-			"scene": "patterns",
-			"id": "content-f4047615-05b8-4bfa-b298-e4658eec7772",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-f4047615-05b8-4bfa-b298-e4658eec7772.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-f4047615-05b8-4bfa-b298-e4658eec7772.mp4",
-			"pointsOfInterest": {
-				"0": "A hypnotic composition of elastic ribbons that transform through time and space."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Elastic Gradients: Tranquil Motion",
-			"title": "",
-			"scene": "patterns",
-			"id": "content-24ffa36c-1959-42a1-a4c1-71fd8452122b",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-24ffa36c-1959-42a1-a4c1-71fd8452122b.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-24ffa36c-1959-42a1-a4c1-71fd8452122b.mp4",
-			"pointsOfInterest": {
-				"0": "A hypnotic composition of elastic ribbons that transform through time and space."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Elastic Gradients: Serenity Motion",
-			"title": "",
-			"scene": "patterns",
-			"id": "content-075374d8-6139-41f7-924f-5d3575903663",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-075374d8-6139-41f7-924f-5d3575903663.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-075374d8-6139-41f7-924f-5d3575903663.mp4",
-			"pointsOfInterest": {
-				"0": "A hypnotic composition of elastic ribbons that transform through time and space."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Elastic Gradients: Refresh Motion",
-			"title": "",
-			"scene": "patterns",
-			"id": "content-6a822dcb-7920-485e-be60-8b320110a15a",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-6a822dcb-7920-485e-be60-8b320110a15a.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-6a822dcb-7920-485e-be60-8b320110a15a.mp4",
-			"pointsOfInterest": {
-				"0": "A hypnotic composition of elastic ribbons that transform through time and space."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Elastic Gradients: Calm Motion",
-			"title": "",
-			"scene": "patterns",
-			"id": "content-d56fd6d4-533f-4f21-bb26-fe178b4f3eff",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-d56fd6d4-533f-4f21-bb26-fe178b4f3eff.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-d56fd6d4-533f-4f21-bb26-fe178b4f3eff.mp4",
-			"pointsOfInterest": {
-				"0": "A hypnotic composition of elastic ribbons that transform through time and space."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Waking Light Motion",
-			"title": "",
-			"scene": "patterns",
-			"id": "content-6fcd1260-daa6-4491-825d-3a1025b7e308",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-6fcd1260-daa6-4491-825d-3a1025b7e308.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-6fcd1260-daa6-4491-825d-3a1025b7e308.mp4",
-			"pointsOfInterest": {
-				"0": "An abstract representation of vibrant sky colors and forms throughout the day."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Sunset Gaze Motion",
-			"title": "",
-			"scene": "patterns",
-			"id": "content-e6d9324f-826e-4adf-93e5-7ccfc9cac7b0",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-e6d9324f-826e-4adf-93e5-7ccfc9cac7b0.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-e6d9324f-826e-4adf-93e5-7ccfc9cac7b0.mp4",
-			"pointsOfInterest": {
-				"0": "An abstract representation of vibrant sky colors and forms throughout the day."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Skymelt Motion",
-			"title": "",
-			"scene": "patterns",
-			"id": "content-c05cef2e-8370-44f2-9622-bd3ee48ab959",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-c05cef2e-8370-44f2-9622-bd3ee48ab959.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-c05cef2e-8370-44f2-9622-bd3ee48ab959.mp4",
-			"pointsOfInterest": {
-				"0": "An abstract representation of vibrant sky colors and forms throughout the day."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Dancing at Dawn Motion",
-			"title": "",
-			"scene": "patterns",
-			"id": "content-b18313eb-00a1-4bde-a91e-89689dd8a9d0",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-b18313eb-00a1-4bde-a91e-89689dd8a9d0.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-b18313eb-00a1-4bde-a91e-89689dd8a9d0.mp4",
-			"pointsOfInterest": {
-				"0": "An abstract representation of vibrant sky colors and forms throughout the day."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "North Symmetry Motion",
-			"title": "",
-			"scene": "patterns",
-			"id": "content-b3a8177f-11a4-4b98-9596-c8d940cb553f",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-b3a8177f-11a4-4b98-9596-c8d940cb553f.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-b3a8177f-11a4-4b98-9596-c8d940cb553f.mp4",
-			"pointsOfInterest": {
-				"0": "A digital exploration of geometry, motion, and symmetry."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "North Spaces Motion",
-			"title": "",
-			"scene": "patterns",
-			"id": "content-98313e1f-eac2-433e-b6a9-b9468c95b74c",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-98313e1f-eac2-433e-b6a9-b9468c95b74c.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-98313e1f-eac2-433e-b6a9-b9468c95b74c.mp4",
-			"pointsOfInterest": {
-				"0": "A digital exploration of geometry, motion, and symmetry."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "North Layering Motion",
-			"title": "",
-			"scene": "patterns",
-			"id": "content-a3c12727-09a4-4b36-8032-5d0ec4433c4b",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-a3c12727-09a4-4b36-8032-5d0ec4433c4b.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-a3c12727-09a4-4b36-8032-5d0ec4433c4b.mp4",
-			"pointsOfInterest": {
-				"0": "A digital exploration of geometry, motion, and symmetry."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "North Expansion Motion",
-			"title": "",
-			"scene": "patterns",
-			"id": "content-dcfaebce-8cc0-44de-ae49-2b547f4570a3",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-dcfaebce-8cc0-44de-ae49-2b547f4570a3.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-dcfaebce-8cc0-44de-ae49-2b547f4570a3.mp4",
-			"pointsOfInterest": {
-				"0": "A digital exploration of geometry, motion, and symmetry."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Light Leaks: Vitality Motion",
-			"title": "",
-			"scene": "patterns",
-			"id": "content-bfb0980c-80d6-4f6f-abb2-542b2c802898",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-bfb0980c-80d6-4f6f-abb2-542b2c802898.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-bfb0980c-80d6-4f6f-abb2-542b2c802898.mp4",
-			"pointsOfInterest": {
-				"0": "A dynamic dream state motion piece with a sculpted lighting effect."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Light Leaks: Tranquil Motion",
-			"title": "",
-			"scene": "patterns",
-			"id": "content-76a244a0-19d9-4897-95d4-f76aab8ef060",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-76a244a0-19d9-4897-95d4-f76aab8ef060.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-76a244a0-19d9-4897-95d4-f76aab8ef060.mp4",
-			"pointsOfInterest": {
-				"0": "A dynamic dream state motion piece with a sculpted lighting effect."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Light Leaks: Serenity Motion",
-			"title": "",
-			"scene": "patterns",
-			"id": "content-1988ca2a-79bd-434c-bee4-680abfb79e29",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-1988ca2a-79bd-434c-bee4-680abfb79e29.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-1988ca2a-79bd-434c-bee4-680abfb79e29.mp4",
-			"pointsOfInterest": {
-				"0": "A dynamic dream state motion piece with a sculpted lighting effect."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Light Leaks: Refresh Motion",
-			"title": "",
-			"scene": "patterns",
-			"id": "content-8b631bb5-fa9b-455c-bea5-1a010539a97b",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-8b631bb5-fa9b-455c-bea5-1a010539a97b.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-8b631bb5-fa9b-455c-bea5-1a010539a97b.mp4",
-			"pointsOfInterest": {
-				"0": "A dynamic dream state motion piece with a sculpted lighting effect."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Light Leaks: Invigorate Motion",
-			"title": "",
-			"scene": "patterns",
-			"id": "content-fc1b76f6-4948-4076-9264-3923644ba291",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-fc1b76f6-4948-4076-9264-3923644ba291.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-fc1b76f6-4948-4076-9264-3923644ba291.mp4",
-			"pointsOfInterest": {
-				"0": "A dynamic dream state motion piece with a sculpted lighting effect."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Light Leaks: Focus Motion",
-			"title": "",
-			"scene": "patterns",
-			"id": "content-eab433cf-10cb-4adb-9f07-2dca2f8ebb6e",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-eab433cf-10cb-4adb-9f07-2dca2f8ebb6e.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-eab433cf-10cb-4adb-9f07-2dca2f8ebb6e.mp4",
-			"pointsOfInterest": {
-				"0": "A dynamic dream state motion piece with a sculpted lighting effect."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Light Leaks: Bliss Motion",
-			"title": "",
-			"scene": "patterns",
-			"id": "content-6bbf7359-01d8-44ac-bb21-98a70a5917cb",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-6bbf7359-01d8-44ac-bb21-98a70a5917cb.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-6bbf7359-01d8-44ac-bb21-98a70a5917cb.mp4",
-			"pointsOfInterest": {
-				"0": "A dynamic dream state motion piece with a sculpted lighting effect."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Coastal White Cliffs",
-			"title": "",
-			"scene": "nature",
-			"id": "content-7b30a2e7-f8f6-4b74-9334-8480025c855c",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-7b30a2e7-f8f6-4b74-9334-8480025c855c.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-7b30a2e7-f8f6-4b74-9334-8480025c855c.mp4",
-			"pointsOfInterest": {
-				"0": "Calm ocean waters roll against the white chalk cliffs of the British Isles in daylight."
-			}
-		},
-		{
-			"timeOfDay": "sunset",
-			"accessibilityLabel": "Cloudy Mountain Sunset",
-			"title": "",
-			"scene": "nature",
-			"id": "content-0337ea90-e015-4a9a-84cc-a34e968a1d10",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-0337ea90-e015-4a9a-84cc-a34e968a1d10.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-0337ea90-e015-4a9a-84cc-a34e968a1d10.mp4",
-			"pointsOfInterest": {
-				"0": "A mountain top peaks above a current of slowly moving clouds at sunset."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Waterfall In The Forest",
-			"title": "",
-			"scene": "nature",
-			"id": "content-375f9f99-1a78-44f7-8563-cf370a252896",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-375f9f99-1a78-44f7-8563-cf370a252896.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-375f9f99-1a78-44f7-8563-cf370a252896.mp4",
-			"pointsOfInterest": {
-				"0": "A slow-motion view of a misty waterfall framed by mossy logs and tall forest trees."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Swaying Green Leaves",
-			"title": "",
-			"scene": "nature",
-			"id": "content-695f5f09-1d34-43ef-bbcd-9e637b8fbfe2",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-695f5f09-1d34-43ef-bbcd-9e637b8fbfe2.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-695f5f09-1d34-43ef-bbcd-9e637b8fbfe2.mp4",
-			"pointsOfInterest": {
-				"0": "Close up detail of large tropical leaves as they sway in the breeze."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Smokey Lava Field",
-			"title": "",
-			"scene": "nature",
-			"id": "content-b6efb9f4-7489-4d53-a243-03f8e1c22d6f",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-b6efb9f4-7489-4d53-a243-03f8e1c22d6f.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-b6efb9f4-7489-4d53-a243-03f8e1c22d6f.mp4",
-			"pointsOfInterest": {
-				"0": "An erupting volcano spews smoke and lava with snowy mountains in the distance."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Rocky Mountainscape",
-			"title": "",
-			"scene": "nature",
-			"id": "content-9fdd7289-060c-47ab-8bd5-0fe657f1a50c",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-9fdd7289-060c-47ab-8bd5-0fe657f1a50c.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-9fdd7289-060c-47ab-8bd5-0fe657f1a50c.mp4",
-			"pointsOfInterest": {
-				"0": "The sun peeks through clouds, casting a golden glow on a moody, rocky mountainscape."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Lava River",
-			"title": "",
-			"scene": "nature",
-			"id": "content-a741d464-cc97-443d-93c5-2597cc482fa7",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-a741d464-cc97-443d-93c5-2597cc482fa7.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-a741d464-cc97-443d-93c5-2597cc482fa7.mp4",
-			"pointsOfInterest": {
-				"0": "A river of molten hot lava slowly flowing through a rocky terrain."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Ice Field",
-			"title": "",
-			"scene": "nature",
-			"id": "content-cee0c4ce-e264-4b34-9340-40fa6292ac59",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-cee0c4ce-e264-4b34-9340-40fa6292ac59.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-cee0c4ce-e264-4b34-9340-40fa6292ac59.mp4",
-			"pointsOfInterest": {
-				"0": "Icebergs float in an ocean as the sun sets on snow covered mountains looming in the distance."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Geometric Waterfall",
-			"title": "",
-			"scene": "nature",
-			"id": "content-5109df9c-c9dd-417a-b682-24e3e6edc3e5",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-5109df9c-c9dd-417a-b682-24e3e6edc3e5.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-5109df9c-c9dd-417a-b682-24e3e6edc3e5.mp4",
-			"pointsOfInterest": {
-				"0": "A waterfall cascades in slow motion into a pool, as seen from the water's surface."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Forest Stream",
-			"title": "",
-			"scene": "nature",
-			"id": "content-0d31b9ce-c733-4089-9257-ba8234b6eef2",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-0d31b9ce-c733-4089-9257-ba8234b6eef2.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-0d31b9ce-c733-4089-9257-ba8234b6eef2.mp4",
-			"pointsOfInterest": {
-				"0": "A tranquil scene of a small stream  gently flowing down the forest floor."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Cloud Covered Mountain",
-			"title": "",
-			"scene": "nature",
-			"id": "content-07a65dc6-ccc9-458d-8d35-d6e3079a9496",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-07a65dc6-ccc9-458d-8d35-d6e3079a9496.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-07a65dc6-ccc9-458d-8d35-d6e3079a9496.mp4",
-			"pointsOfInterest": {
-				"0": "Large plumes of steam rise from Marmolada, the largest mountain in the Dolomite Mountains, Italy."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Snow Flurry by the River",
-			"title": "",
-			"scene": "nature",
-			"id": "content-5cd28834-7c08-40fa-8660-6ce892e45a8d",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-5cd28834-7c08-40fa-8660-6ce892e45a8d.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-5cd28834-7c08-40fa-8660-6ce892e45a8d.mp4",
-			"pointsOfInterest": {
-				"0": "A snowy winter landscape in Yosemite National Park"
-			}
-		},
-		{
-			"timeOfDay": "sunset",
-			"accessibilityLabel": "Sunset Beach Bonfire",
-			"title": "",
-			"scene": "fire",
-			"id": "content-797f3ba6-8913-4215-bdec-29c3ef3be88c",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-797f3ba6-8913-4215-bdec-29c3ef3be88c.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-797f3ba6-8913-4215-bdec-29c3ef3be88c.mp4",
-			"pointsOfInterest": {
-				"0": "Beach bonfire at sunset"
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Peaceful Snowy Afternoon",
-			"title": "",
-			"scene": "nature",
-			"id": "content-85922aa7-18a3-4b58-8d8c-4b530070c353",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-85922aa7-18a3-4b58-8d8c-4b530070c353.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-85922aa7-18a3-4b58-8d8c-4b530070c353.mp4",
-			"pointsOfInterest": {
-				"0": "Falling snow in winter at Oirase River in Aomori Prefecture, Japan"
-			}
-		},
-		{
-			"timeOfDay": "night",
-			"accessibilityLabel": "Sparks Rising",
-			"title": "",
-			"scene": "fire",
-			"id": "content-8bce100d-9817-420c-b535-5cdd631ec5a9",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-8bce100d-9817-420c-b535-5cdd631ec5a9.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-8bce100d-9817-420c-b535-5cdd631ec5a9.mp4",
-			"pointsOfInterest": {
-				"0": "Bonfire sparks floating over a black background"
-			}
-		},
-		{
-			"timeOfDay": "night",
-			"accessibilityLabel": "Cozy Evening Fire",
-			"title": "",
-			"scene": "fire",
-			"id": "content-df92b4e1-0409-4a57-9ed8-fa63a8c2c597",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-df92b4e1-0409-4a57-9ed8-fa63a8c2c597.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-df92b4e1-0409-4a57-9ed8-fa63a8c2c597.mp4",
-			"pointsOfInterest": {
-				"0": "Wood burning in a cozy fireplace at home"
-			}
-		},
-		{
-			"timeOfDay": "night",
-			"accessibilityLabel": "Calm Fireplace",
-			"title": "",
-			"scene": "fire",
-			"id": "content-f440e359-8b39-48e3-b9b2-c666bc270e27",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-f440e359-8b39-48e3-b9b2-c666bc270e27.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-f440e359-8b39-48e3-b9b2-c666bc270e27.mp4",
-			"pointsOfInterest": {
-				"0": "Logs burning in fireplace"
-			}
-		},
-		{
-			"timeOfDay": "sunset",
-			"accessibilityLabel": "Polar Sunset",
-			"title": "",
-			"scene": "nature",
-			"id": "content-f5e21abc-a775-4d9d-bb07-2983787a1a10",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-f5e21abc-a775-4d9d-bb07-2983787a1a10.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-f5e21abc-a775-4d9d-bb07-2983787a1a10.mp4",
-			"pointsOfInterest": {
-				"0": "Winter sunset time-lapse"
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Windy Mountain Top",
-			"title": "",
-			"scene": "nature",
-			"id": "content-d22ed373-a23c-416d-b856-9d3848275279",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-d22ed373-a23c-416d-b856-9d3848275279.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-d22ed373-a23c-416d-b856-9d3848275279.mp4",
-			"pointsOfInterest": {
-				"0": "Strong winds blow snow across the shoulder of a snow-covered Mont Blanc."
-			}
-		},
-		{
-			"timeOfDay": "sunset",
-			"accessibilityLabel": "Vibrant Sunset",
-			"title": "",
-			"scene": "nature",
-			"id": "content-cbea0741-c4b1-4613-b339-2b2d9049f3aa",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-cbea0741-c4b1-4613-b339-2b2d9049f3aa.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-cbea0741-c4b1-4613-b339-2b2d9049f3aa.mp4",
-			"pointsOfInterest": {
-				"0": "A colorful sunset over the Atlantic Ocean with vibrant cloudscape"
-			}
-		},
-		{
-			"timeOfDay": "sunrise",
-			"accessibilityLabel": "Sunrise Over Water",
-			"title": "",
-			"scene": "nature",
-			"id": "content-9956ed96-db87-4283-b6df-a5982dcdd9b2",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-9956ed96-db87-4283-b6df-a5982dcdd9b2.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-9956ed96-db87-4283-b6df-a5982dcdd9b2.mp4",
-			"pointsOfInterest": {
-				"0": "Water reflection of a mountain sunrise time-lapse."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Sunny Blue Sky",
-			"title": "",
-			"scene": "nature",
-			"id": "content-ab4b56de-5bbe-4475-91ba-daaf63aca172",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-ab4b56de-5bbe-4475-91ba-daaf63aca172.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-ab4b56de-5bbe-4475-91ba-daaf63aca172.mp4",
-			"pointsOfInterest": {
-				"0": "A sky at sunset in slow motion with white fluffy clouds."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Snowy River",
-			"title": "",
-			"scene": "nature",
-			"id": "content-8d28ff8d-e91b-47d4-8b8d-792444ea92da",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-8d28ff8d-e91b-47d4-8b8d-792444ea92da.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-8d28ff8d-e91b-47d4-8b8d-792444ea92da.mp4",
-			"pointsOfInterest": {
-				"0": "A winter scene of snow covered trees on each side of a partially frozen river with water flowing through."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Sand Dunes",
-			"title": "",
-			"scene": "nature",
-			"id": "content-5f937efd-3e34-4947-86f9-9161b0a2238d",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-5f937efd-3e34-4947-86f9-9161b0a2238d.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-5f937efd-3e34-4947-86f9-9161b0a2238d.mp4",
-			"pointsOfInterest": {
-				"0": "Wind blowing through a desert landscape of sand dunes, located in the Sahara Desert"
-			}
-		},
-		{
-			"timeOfDay": "sunrise",
-			"accessibilityLabel": "Rocky Mountain Sunrise",
-			"title": "",
-			"scene": "nature",
-			"id": "content-1ce566be-9002-4143-ac65-d90f307a4ab8",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-1ce566be-9002-4143-ac65-d90f307a4ab8.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-1ce566be-9002-4143-ac65-d90f307a4ab8.mp4",
-			"pointsOfInterest": {
-				"0": "Sunrise Time Lapse rocky mountains after a heavy snowfall."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Mountain River",
-			"title": "",
-			"scene": "nature",
-			"id": "content-fe8f3976-fcfa-405e-8d5c-286f57df7e74",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-fe8f3976-fcfa-405e-8d5c-286f57df7e74.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-fe8f3976-fcfa-405e-8d5c-286f57df7e74.mp4",
-			"pointsOfInterest": {
-				"0": "Rushing mountain river in the Bavarian Alps, Sylvenstein, Germany"
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Misty River",
-			"title": "",
-			"scene": "nature",
-			"id": "content-c0055cd6-1b36-459d-8d79-b6ac7a892fcf",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-c0055cd6-1b36-459d-8d79-b6ac7a892fcf.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-c0055cd6-1b36-459d-8d79-b6ac7a892fcf.mp4",
-			"pointsOfInterest": {
-				"0": "Misty river in the Alps with evening sun and snowy trees."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Lavender Fields Motion",
-			"title": "",
-			"scene": "nature",
-			"id": "content-a5448b6c-0a36-4c23-baed-9cd106f2d71e",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-a5448b6c-0a36-4c23-baed-9cd106f2d71e.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-a5448b6c-0a36-4c23-baed-9cd106f2d71e.mp4",
-			"pointsOfInterest": {
-				"0": "Purple fields of blooming lavender flowers in Provence, France."
-			}
-		},
-		{
-			"timeOfDay": "sunset",
-			"accessibilityLabel": "Gentle Moments",
-			"title": "",
-			"scene": "nature",
-			"id": "content-b69c91bf-9b03-4697-b3e8-23be15b75afc",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-b69c91bf-9b03-4697-b3e8-23be15b75afc.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-b69c91bf-9b03-4697-b3e8-23be15b75afc.mp4",
-			"pointsOfInterest": {
-				"0": "Gentle lake within a serene mountains landscape at sunset."
-			}
-		},
-		{
-			"timeOfDay": "night",
-			"accessibilityLabel": "Aurora Borealis",
-			"title": "",
-			"scene": "nature",
-			"id": "content-0c7e91c9-bec7-453b-9163-cd9605186157",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-0c7e91c9-bec7-453b-9163-cd9605186157.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-0c7e91c9-bec7-453b-9163-cd9605186157.mp4",
-			"pointsOfInterest": {
-				"0": "A slow motion time lapse of an Aurora Borealis phenomenon over mountains and snow."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Turquoise Coast",
-			"title": "",
-			"scene": "beach",
-			"id": "content-77793fbb-1315-41ca-9b66-0eb92048ea17",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-77793fbb-1315-41ca-9b66-0eb92048ea17.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-77793fbb-1315-41ca-9b66-0eb92048ea17.mp4",
-			"pointsOfInterest": {
-				"0": "Aerial view of turquoise water and breaking waves at Ölüdeniz Beach, Turkey."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Sponge Coral",
-			"title": "",
-			"scene": "sea",
-			"id": "content-e72ec070-a9ee-4a8b-9845-d5d0525e9347",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-e72ec070-a9ee-4a8b-9845-d5d0525e9347.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-e72ec070-a9ee-4a8b-9845-d5d0525e9347.mp4",
-			"pointsOfInterest": {
-				"0": "A purple and blue sponge coral waving with the water's current."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Siamese Fighting Fish",
-			"title": "",
-			"scene": "sea",
-			"id": "content-3fb8f0dc-83e9-43d8-a500-d95364e60fa4",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-3fb8f0dc-83e9-43d8-a500-d95364e60fa4.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-3fb8f0dc-83e9-43d8-a500-d95364e60fa4.mp4",
-			"pointsOfInterest": {
-				"0": "Vibrant Siamese fighting fish swimming."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Sea Anemone",
-			"title": "",
-			"scene": "sea",
-			"id": "content-902bec1a-d887-4b15-b119-1ad179910b44",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-902bec1a-d887-4b15-b119-1ad179910b44.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-902bec1a-d887-4b15-b119-1ad179910b44.mp4",
-			"pointsOfInterest": {
-				"0": "Clownfish swimming in waving fluorescent anemone."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Rocky Sea",
-			"title": "",
-			"scene": "sea",
-			"id": "content-d74dea5b-648d-47c2-abc0-ec0876c2eb27",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-d74dea5b-648d-47c2-abc0-ec0876c2eb27.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-d74dea5b-648d-47c2-abc0-ec0876c2eb27.mp4",
-			"pointsOfInterest": {
-				"0": "Stormy Atlantic waves breaking on black rocks."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "The Oculus Transportation Hub",
-			"title": "",
-			"scene": "city",
-			"id": "content-0e2c8ff3-1f28-4c59-bc08-9d813e695100",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-0e2c8ff3-1f28-4c59-bc08-9d813e695100.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-0e2c8ff3-1f28-4c59-bc08-9d813e695100.mp4",
-			"pointsOfInterest": {
-				"0": "A view from under the eaves of the NYC World Trade Center Transportation Hub, The Oculus."
-			}
-		},
-		{
-			"timeOfDay": "sunset",
-			"accessibilityLabel": "Sunset at the Sydney Opera House",
-			"title": "",
-			"scene": "city",
-			"id": "content-0d9639cb-46b1-44b1-952b-abd80507f0b5",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-0d9639cb-46b1-44b1-952b-abd80507f0b5.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-0d9639cb-46b1-44b1-952b-abd80507f0b5.mp4",
-			"pointsOfInterest": {
-				"0": "The Sydney Opera house silhouette's a beautiful ocean sunset in the harbour."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Sunny Afternoon in Florence, Italy",
-			"title": "",
-			"scene": "city",
-			"id": "content-832de54b-ef9b-469f-bf15-459ab668d1ca",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-832de54b-ef9b-469f-bf15-459ab668d1ca.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-832de54b-ef9b-469f-bf15-459ab668d1ca.mp4",
-			"pointsOfInterest": {
-				"0": "Sunny afternoon overlook of Florence, Italy, with the Duomo defining the skyline."
-			}
-		},
-		{
-			"timeOfDay": "night",
-			"accessibilityLabel": "Neon City",
-			"title": "",
-			"scene": "city",
-			"id": "content-8cc628a1-1f11-43aa-92a4-8d3026a53272",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-8cc628a1-1f11-43aa-92a4-8d3026a53272.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-8cc628a1-1f11-43aa-92a4-8d3026a53272.mp4",
-			"pointsOfInterest": {
-				"0": "Cars cruise through a neon-lit Singapore cityscape at night."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Clouds Over The Golden Gate Bridge",
-			"title": "",
-			"scene": "city",
-			"id": "content-dc50fb3c-701a-4c6b-b3e0-e8f82d8b5142",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-dc50fb3c-701a-4c6b-b3e0-e8f82d8b5142.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-dc50fb3c-701a-4c6b-b3e0-e8f82d8b5142.mp4",
-			"pointsOfInterest": {
-				"0": "The Golden Gate Bridge can be seen peeking above the clouds as they slowly roll by."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Bay Bridge over Treasure Island",
-			"title": "",
-			"scene": "city",
-			"id": "content-cef6e713-0c1b-4eaa-bb5b-21f156046711",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-cef6e713-0c1b-4eaa-bb5b-21f156046711.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-cef6e713-0c1b-4eaa-bb5b-21f156046711.mp4",
-			"pointsOfInterest": {
-				"0": "A quiet, sunny afternoon view of The Bay Bridge crossing over Treasure Island."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Spinner Dolphins",
-			"title": "",
-			"scene": "sea",
-			"id": "content-5a9b48bd-f1ba-48d7-a630-5df8345ce488",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-5a9b48bd-f1ba-48d7-a630-5df8345ce488.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-5a9b48bd-f1ba-48d7-a630-5df8345ce488.mp4",
-			"pointsOfInterest": {
-				"0": "Curious, playful spinner dolphins socialize near the Hawaiian shore during the day."
-			}
-		},
-		{
-			"timeOfDay": "day",
-			"accessibilityLabel": "Faroe Islands",
-			"title": "",
-			"scene": "nature",
-			"id": "content-e9e7e61e-5ade-4164-95b7-68a0a4e570c2",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-e9e7e61e-5ade-4164-95b7-68a0a4e570c2.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-e9e7e61e-5ade-4164-95b7-68a0a4e570c2.mp4",
-			"pointsOfInterest": {
-				"0": "The Faroe Islands: Rugged, volcanic islands in the North Atlantic with unique landscapes."
-			}
-		},
-		{
-			"timeOfDay": "night",
-			"accessibilityLabel": "Shooting Stars Time-lapse",
-			"title": "",
-			"scene": "space",
-			"id": "content-d4f623e8-d559-4993-b943-cc849024939b",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-d4f623e8-d559-4993-b943-cc849024939b.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-d4f623e8-d559-4993-b943-cc849024939b.mp4",
-			"pointsOfInterest": {
-				"0": "Star trails illuminate the night sky as waves crash along the rocky coastline."
-			}
-		},
-		{
-			"timeOfDay": "night",
-			"accessibilityLabel": "Planet Earth",
-			"title": "",
-			"scene": "space",
-			"id": "content-a5ba1bdf-afc1-4066-9803-098c31237296",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-a5ba1bdf-afc1-4066-9803-098c31237296.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-a5ba1bdf-afc1-4066-9803-098c31237296.mp4",
-			"pointsOfInterest": {
-				"0": "Time-lapse of Earth rotating, showing city lights from space."
-			}
-		},
-		{
-			"timeOfDay": "night",
-			"accessibilityLabel": "Night Sky Time-lapse",
-			"title": "",
-			"scene": "space",
-			"id": "content-ca8346df-646d-47e1-b997-e0c68785800f",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-ca8346df-646d-47e1-b997-e0c68785800f.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-ca8346df-646d-47e1-b997-e0c68785800f.mp4",
-			"pointsOfInterest": {
-				"0": "The sun sets behind a mountain as the stars appear and travel across the night sky."
-			}
-		},
-		{
-			"timeOfDay": "night",
-			"accessibilityLabel": "Galaxy Time-lapse",
-			"title": "",
-			"scene": "space",
-			"id": "content-41afee51-85ba-48b2-93da-21fd5a2d165d",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-41afee51-85ba-48b2-93da-21fd5a2d165d.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-41afee51-85ba-48b2-93da-21fd5a2d165d.mp4",
-			"pointsOfInterest": {
-				"0": "A time-lapse of the Milky Way Galaxy traveling across the night sky."
-			}
-		},
-		{
-			"timeOfDay": "night",
-			"accessibilityLabel": "Earth Meets Sky Time-lapse",
-			"title": "",
-			"scene": "space",
-			"id": "content-0a1d2549-ab74-4f18-a9ed-b0b9cfa031ff",
-			"url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-0a1d2549-ab74-4f18-a9ed-b0b9cfa031ff.mp4",
-			"url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-0a1d2549-ab74-4f18-a9ed-b0b9cfa031ff.mp4",
-			"pointsOfInterest": {
-				"0": "Clouds clear over mountaintops, revealing a Milky Way time-lapse."
-			}
-		}
-	]
+    "assets": [
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Fisk Train",
+            "title": "",
+            "scene": "sea",
+            "id": "content-d1b2090f-f2ad-49fa-bbc7-4ec64957680b",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-d1b2090f-f2ad-49fa-bbc7-4ec64957680b.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-d1b2090f-f2ad-49fa-bbc7-4ec64957680b.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_d1b2090f_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Color on Parade",
+            "title": "",
+            "scene": "sea",
+            "id": "content-91fbd4d1-6ec9-4593-a7ac-f60a6ce76f3f",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-91fbd4d1-6ec9-4593-a7ac-f60a6ce76f3f.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-91fbd4d1-6ec9-4593-a7ac-f60a6ce76f3f.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_91fbd4d1_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Jack Formatics",
+            "title": "",
+            "scene": "sea",
+            "id": "content-07bdc4a2-e78d-4654-8654-43535af8c250",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-07bdc4a2-e78d-4654-8654-43535af8c250.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-07bdc4a2-e78d-4654-8654-43535af8c250.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_07bdc4a2_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Massive Fish School",
+            "title": "",
+            "scene": "sea",
+            "id": "content-eb587210-bad9-4007-b812-9c3ca0eea447",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-eb587210-bad9-4007-b812-9c3ca0eea447.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-eb587210-bad9-4007-b812-9c3ca0eea447.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_eb587210_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Band of Jacks",
+            "title": "",
+            "scene": "sea",
+            "id": "content-cf158e88-0e98-46a7-9d1c-1d9e47d76475",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-cf158e88-0e98-46a7-9d1c-1d9e47d76475.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-cf158e88-0e98-46a7-9d1c-1d9e47d76475.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_cf158e88_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Sardine Bait Balls",
+            "title": "",
+            "scene": "sea",
+            "id": "content-094ad2b1-07ec-40e4-8603-0f4e265d66a8",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-094ad2b1-07ec-40e4-8603-0f4e265d66a8.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-094ad2b1-07ec-40e4-8603-0f4e265d66a8.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_094ad2b1_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Fish Tower",
+            "title": "",
+            "scene": "sea",
+            "id": "content-ff0ab38d-d878-47cd-9499-7e2df0ada55b",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-ff0ab38d-d878-47cd-9499-7e2df0ada55b.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-ff0ab38d-d878-47cd-9499-7e2df0ada55b.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_ff0ab38d_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Sardine Hunters",
+            "title": "",
+            "scene": "sea",
+            "id": "content-f5a26b43-4b28-420c-a4a3-05b011f22546",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-f5a26b43-4b28-420c-a4a3-05b011f22546.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-f5a26b43-4b28-420c-a4a3-05b011f22546.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_f5a26b43_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Magdalena Bay Sea Cliffs",
+            "title": "",
+            "scene": "beach",
+            "id": "content-6baf8f6b-0fcc-48c6-8d2f-7a72d8ab0166",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-6baf8f6b-0fcc-48c6-8d2f-7a72d8ab0166.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-6baf8f6b-0fcc-48c6-8d2f-7a72d8ab0166.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_6baf8f6b_0"
+            }
+        },
+        {
+            "timeOfDay": "sunset",
+            "accessibilityLabel": "Magdalena Bay Sunset",
+            "title": "",
+            "scene": "sea",
+            "id": "content-82f845c1-85ae-4eba-b57a-7860f1e8e998",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-82f845c1-85ae-4eba-b57a-7860f1e8e998.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-82f845c1-85ae-4eba-b57a-7860f1e8e998.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_82f845c1_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Mangroves Meet Ocean",
+            "title": "",
+            "scene": "beach",
+            "id": "content-ac8b4de6-cc05-442e-aa2f-33a2ec8f92f7",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-ac8b4de6-cc05-442e-aa2f-33a2ec8f92f7.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-ac8b4de6-cc05-442e-aa2f-33a2ec8f92f7.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_ac8b4de6_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "The Arch of Cabo San Lucas",
+            "title": "",
+            "scene": "sea",
+            "id": "content-af6685b8-c7fe-44c5-865f-223e7cca26b4",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-af6685b8-c7fe-44c5-865f-223e7cca26b4.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-af6685b8-c7fe-44c5-865f-223e7cca26b4.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_af6685b8_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Beach from Above",
+            "title": "",
+            "scene": "beach",
+            "id": "content-daf38cfa-0974-4c64-b332-8812cf8c831c",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-daf38cfa-0974-4c64-b332-8812cf8c831c.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-daf38cfa-0974-4c64-b332-8812cf8c831c.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_daf38cfa_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Cabo Pulmo Beaches",
+            "title": "",
+            "scene": "beach",
+            "id": "content-f82d75b8-94e1-429d-bdb7-0db5c9fd9725",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-f82d75b8-94e1-429d-bdb7-0db5c9fd9725.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-f82d75b8-94e1-429d-bdb7-0db5c9fd9725.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_f82d75b8_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Sea Lion Games",
+            "title": "",
+            "scene": "sea",
+            "id": "content-447b1a9e-53f3-459c-a5cf-dbb717e3d010",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-447b1a9e-53f3-459c-a5cf-dbb717e3d010.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-447b1a9e-53f3-459c-a5cf-dbb717e3d010.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_447b1a9e_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Chasing Mackerel",
+            "title": "",
+            "scene": "sea",
+            "id": "content-7a0c7986-cbf4-42a4-8673-b2402f5afc82",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-7a0c7986-cbf4-42a4-8673-b2402f5afc82.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-7a0c7986-cbf4-42a4-8673-b2402f5afc82.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_7a0c7986_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "We Are Family",
+            "title": "",
+            "scene": "sea",
+            "id": "content-90eef1c7-9c5d-42d9-a563-993b7d756846",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-90eef1c7-9c5d-42d9-a563-993b7d756846.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-90eef1c7-9c5d-42d9-a563-993b7d756846.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_90eef1c7_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Sea Lion Paradise",
+            "title": "",
+            "scene": "sea",
+            "id": "content-fada2d8c-130e-4000-967e-368559c6cc8e",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-fada2d8c-130e-4000-967e-368559c6cc8e.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-fada2d8c-130e-4000-967e-368559c6cc8e.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_fada2d8c_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Parting the Fish Curtain",
+            "title": "",
+            "scene": "sea",
+            "id": "content-f9370703-48ca-447c-905e-234d1a51a0df",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-f9370703-48ca-447c-905e-234d1a51a0df.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-f9370703-48ca-447c-905e-234d1a51a0df.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_f9370703_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Soda lake bloom",
+            "title": "",
+            "scene": "nature",
+            "id": "content-29ee9e04-4562-43f0-8670-d9ed842615d1",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-29ee9e04-4562-43f0-8670-d9ed842615d1.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-29ee9e04-4562-43f0-8670-d9ed842615d1.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_29ee9e04_0"
+            }
+        },
+        {
+            "timeOfDay": "sunrise",
+            "accessibilityLabel": "Morning mist",
+            "title": "",
+            "scene": "nature",
+            "id": "content-8dd41619-4b4d-4077-aa02-5ad62a658f7d",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-8dd41619-4b4d-4077-aa02-5ad62a658f7d.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-8dd41619-4b4d-4077-aa02-5ad62a658f7d.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_8dd41619_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Carizzo wildflowers",
+            "title": "",
+            "scene": "nature",
+            "id": "content-d372544f-388a-4811-8f12-1ad3d01f48b2",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-d372544f-388a-4811-8f12-1ad3d01f48b2.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-d372544f-388a-4811-8f12-1ad3d01f48b2.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_d372544f_0"
+            }
+        },
+        {
+            "timeOfDay": "sunrise",
+            "accessibilityLabel": "Trona sunrise and beachside blooms",
+            "title": "",
+            "scene": "nature",
+            "id": "content-dae24c2f-97d6-4ef1-8c94-e4b5e6d57544",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-dae24c2f-97d6-4ef1-8c94-e4b5e6d57544.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-dae24c2f-97d6-4ef1-8c94-e4b5e6d57544.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_dae24c2f_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Northern Fjords of Norway",
+            "title": "",
+            "scene": "nature",
+            "id": "content-aa6726c3-9b24-4e1b-8e74-46a061385087",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-aa6726c3-9b24-4e1b-8e74-46a061385087.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-aa6726c3-9b24-4e1b-8e74-46a061385087.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_aa6726c3_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Lofoten Islands",
+            "title": "",
+            "scene": "nature",
+            "id": "content-32bfa054-b5bb-48a3-b05f-e3024057abe1",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-32bfa054-b5bb-48a3-b05f-e3024057abe1.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-32bfa054-b5bb-48a3-b05f-e3024057abe1.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_32bfa054_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Zebras",
+            "title": "",
+            "scene": "nature",
+            "id": "content-efa40377-381b-49b2-a3cb-cae70093fc34",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-efa40377-381b-49b2-a3cb-cae70093fc34.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-efa40377-381b-49b2-a3cb-cae70093fc34.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_efa40377_0"
+            }
+        },
+        {
+            "timeOfDay": "sunset",
+            "accessibilityLabel": "Elephant Sunset",
+            "title": "",
+            "scene": "nature",
+            "id": "content-22b4f764-b0b9-41bc-b02a-4543139ed365",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-22b4f764-b0b9-41bc-b02a-4543139ed365.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-22b4f764-b0b9-41bc-b02a-4543139ed365.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_22b4f764_0"
+            }
+        },
+        {
+            "timeOfDay": "sunrise",
+            "accessibilityLabel": "Dawn and Dust",
+            "title": "",
+            "scene": "nature",
+            "id": "content-02f6361d-390c-4015-a06d-e92bf6d727aa",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-02f6361d-390c-4015-a06d-e92bf6d727aa.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-02f6361d-390c-4015-a06d-e92bf6d727aa.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_02f6361d_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Friends On The Savannah",
+            "title": "",
+            "scene": "nature",
+            "id": "content-adeb362a-47c2-475c-b5c5-37879c0a6dfc",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-adeb362a-47c2-475c-b5c5-37879c0a6dfc.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-adeb362a-47c2-475c-b5c5-37879c0a6dfc.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_adeb362a_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "The Big 5 of Africa",
+            "title": "",
+            "scene": "nature",
+            "id": "content-bfd4ffc6-0901-44dc-b939-da5f3e958eaa",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-bfd4ffc6-0901-44dc-b939-da5f3e958eaa.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-bfd4ffc6-0901-44dc-b939-da5f3e958eaa.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_bfd4ffc6_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Elephants Down By The River",
+            "title": "",
+            "scene": "nature",
+            "id": "content-5853ae03-cf6e-4087-ad46-670ef0b225f2",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-5853ae03-cf6e-4087-ad46-670ef0b225f2.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-5853ae03-cf6e-4087-ad46-670ef0b225f2.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_5853ae03_0"
+            }
+        },
+        {
+            "timeOfDay": "sunset",
+            "accessibilityLabel": "Baboons",
+            "title": "",
+            "scene": "nature",
+            "id": "content-ed1551b4-1a65-4706-922b-1844fa2c85c7",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-ed1551b4-1a65-4706-922b-1844fa2c85c7.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-ed1551b4-1a65-4706-922b-1844fa2c85c7.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_ed1551b4_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Relaxing Lions",
+            "title": "",
+            "scene": "nature",
+            "id": "content-dacdbc4b-3132-4685-a9d1-8478488c8bb4",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-dacdbc4b-3132-4685-a9d1-8478488c8bb4.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-dacdbc4b-3132-4685-a9d1-8478488c8bb4.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_dacdbc4b_0"
+            }
+        },
+        {
+            "timeOfDay": "sunset",
+            "accessibilityLabel": "Flamingo Bay",
+            "title": "",
+            "scene": "nature",
+            "id": "content-98701494-85bf-4b51-90af-a60921221de8",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-98701494-85bf-4b51-90af-a60921221de8.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-98701494-85bf-4b51-90af-a60921221de8.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_98701494_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Victoria Falls",
+            "title": "",
+            "scene": "nature",
+            "id": "content-583ab8d7-e2d2-4237-9dba-d27b09e3ac34",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-583ab8d7-e2d2-4237-9dba-d27b09e3ac34.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-583ab8d7-e2d2-4237-9dba-d27b09e3ac34.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_583ab8d7_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Dunes Of Sossuvlei",
+            "title": "",
+            "scene": "nature",
+            "id": "content-e09fee49-492e-4c84-87ab-16101cc7a8fd",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-e09fee49-492e-4c84-87ab-16101cc7a8fd.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-e09fee49-492e-4c84-87ab-16101cc7a8fd.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_e09fee49_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Namibia Landscapes",
+            "title": "",
+            "scene": "nature",
+            "id": "content-ee377c5d-2076-4279-843e-f5163e4703a3",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-ee377c5d-2076-4279-843e-f5163e4703a3.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-ee377c5d-2076-4279-843e-f5163e4703a3.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_ee377c5d_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Okavango From The Air",
+            "title": "",
+            "scene": "nature",
+            "id": "content-b3f2b993-31fd-4dea-b8d5-52f048be01e9",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-b3f2b993-31fd-4dea-b8d5-52f048be01e9.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-b3f2b993-31fd-4dea-b8d5-52f048be01e9.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_b3f2b993_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Spitzkoppe Peak",
+            "title": "",
+            "scene": "nature",
+            "id": "content-9f2ce803-dda4-4974-a7ed-7003da8c599b",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-9f2ce803-dda4-4974-a7ed-7003da8c599b.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-9f2ce803-dda4-4974-a7ed-7003da8c599b.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_9f2ce803_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Coastal Sand Dunes",
+            "title": "",
+            "scene": "nature",
+            "id": "content-c36dc382-9f10-4e77-b766-1e35b21eda19",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-c36dc382-9f10-4e77-b766-1e35b21eda19.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-c36dc382-9f10-4e77-b766-1e35b21eda19.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_c36dc382_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "African Wildlife Icons",
+            "title": "",
+            "scene": "nature",
+            "id": "content-be105994-60f3-4db2-91cb-284eb96ce9cc",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-be105994-60f3-4db2-91cb-284eb96ce9cc.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-be105994-60f3-4db2-91cb-284eb96ce9cc.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_be105994_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Elastic Gradients: Rhythm Motion",
+            "title": "",
+            "scene": "patterns",
+            "id": "content-36e9f743-c256-45b9-a63b-82654e1c5b42",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-36e9f743-c256-45b9-a63b-82654e1c5b42.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-36e9f743-c256-45b9-a63b-82654e1c5b42.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_36e9f743_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Elastic Gradients: Invigoration Motion",
+            "title": "",
+            "scene": "patterns",
+            "id": "content-2f3ab81b-7375-4265-b71f-0202059420b9",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-2f3ab81b-7375-4265-b71f-0202059420b9.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-2f3ab81b-7375-4265-b71f-0202059420b9.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_2f3ab81b_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Elastic Gradients: Focus Motion",
+            "title": "",
+            "scene": "patterns",
+            "id": "content-e854de73-a53f-490a-a9c8-cf84396982eb",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-e854de73-a53f-490a-a9c8-cf84396982eb.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-e854de73-a53f-490a-a9c8-cf84396982eb.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_e854de73_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Elastic Gradients: Bliss Motion",
+            "title": "",
+            "scene": "patterns",
+            "id": "content-f4047615-05b8-4bfa-b298-e4658eec7772",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-f4047615-05b8-4bfa-b298-e4658eec7772.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-f4047615-05b8-4bfa-b298-e4658eec7772.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_f4047615_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Elastic Gradients: Tranquil Motion",
+            "title": "",
+            "scene": "patterns",
+            "id": "content-24ffa36c-1959-42a1-a4c1-71fd8452122b",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-24ffa36c-1959-42a1-a4c1-71fd8452122b.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-24ffa36c-1959-42a1-a4c1-71fd8452122b.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_24ffa36c_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Elastic Gradients: Serenity Motion",
+            "title": "",
+            "scene": "patterns",
+            "id": "content-075374d8-6139-41f7-924f-5d3575903663",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-075374d8-6139-41f7-924f-5d3575903663.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-075374d8-6139-41f7-924f-5d3575903663.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_075374d8_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Elastic Gradients: Refresh Motion",
+            "title": "",
+            "scene": "patterns",
+            "id": "content-6a822dcb-7920-485e-be60-8b320110a15a",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-6a822dcb-7920-485e-be60-8b320110a15a.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-6a822dcb-7920-485e-be60-8b320110a15a.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_6a822dcb_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Elastic Gradients: Calm Motion",
+            "title": "",
+            "scene": "patterns",
+            "id": "content-d56fd6d4-533f-4f21-bb26-fe178b4f3eff",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-d56fd6d4-533f-4f21-bb26-fe178b4f3eff.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-d56fd6d4-533f-4f21-bb26-fe178b4f3eff.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_d56fd6d4_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Waking Light Motion",
+            "title": "",
+            "scene": "patterns",
+            "id": "content-6fcd1260-daa6-4491-825d-3a1025b7e308",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-6fcd1260-daa6-4491-825d-3a1025b7e308.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-6fcd1260-daa6-4491-825d-3a1025b7e308.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_6fcd1260_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Sunset Gaze Motion",
+            "title": "",
+            "scene": "patterns",
+            "id": "content-e6d9324f-826e-4adf-93e5-7ccfc9cac7b0",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-e6d9324f-826e-4adf-93e5-7ccfc9cac7b0.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-e6d9324f-826e-4adf-93e5-7ccfc9cac7b0.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_e6d9324f_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Skymelt Motion",
+            "title": "",
+            "scene": "patterns",
+            "id": "content-c05cef2e-8370-44f2-9622-bd3ee48ab959",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-c05cef2e-8370-44f2-9622-bd3ee48ab959.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-c05cef2e-8370-44f2-9622-bd3ee48ab959.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_c05cef2e_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Dancing at Dawn Motion",
+            "title": "",
+            "scene": "patterns",
+            "id": "content-b18313eb-00a1-4bde-a91e-89689dd8a9d0",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-b18313eb-00a1-4bde-a91e-89689dd8a9d0.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-b18313eb-00a1-4bde-a91e-89689dd8a9d0.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_b18313eb_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "North Symmetry Motion",
+            "title": "",
+            "scene": "patterns",
+            "id": "content-b3a8177f-11a4-4b98-9596-c8d940cb553f",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-b3a8177f-11a4-4b98-9596-c8d940cb553f.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-b3a8177f-11a4-4b98-9596-c8d940cb553f.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_b3a8177f_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "North Spaces Motion",
+            "title": "",
+            "scene": "patterns",
+            "id": "content-98313e1f-eac2-433e-b6a9-b9468c95b74c",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-98313e1f-eac2-433e-b6a9-b9468c95b74c.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-98313e1f-eac2-433e-b6a9-b9468c95b74c.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_98313e1f_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "North Layering Motion",
+            "title": "",
+            "scene": "patterns",
+            "id": "content-a3c12727-09a4-4b36-8032-5d0ec4433c4b",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-a3c12727-09a4-4b36-8032-5d0ec4433c4b.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-a3c12727-09a4-4b36-8032-5d0ec4433c4b.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_a3c12727_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "North Expansion Motion",
+            "title": "",
+            "scene": "patterns",
+            "id": "content-dcfaebce-8cc0-44de-ae49-2b547f4570a3",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-dcfaebce-8cc0-44de-ae49-2b547f4570a3.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-dcfaebce-8cc0-44de-ae49-2b547f4570a3.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_dcfaebce_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Light Leaks: Vitality Motion",
+            "title": "",
+            "scene": "patterns",
+            "id": "content-bfb0980c-80d6-4f6f-abb2-542b2c802898",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-bfb0980c-80d6-4f6f-abb2-542b2c802898.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-bfb0980c-80d6-4f6f-abb2-542b2c802898.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_bfb0980c_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Light Leaks: Tranquil Motion",
+            "title": "",
+            "scene": "patterns",
+            "id": "content-76a244a0-19d9-4897-95d4-f76aab8ef060",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-76a244a0-19d9-4897-95d4-f76aab8ef060.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-76a244a0-19d9-4897-95d4-f76aab8ef060.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_76a244a0_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Light Leaks: Serenity Motion",
+            "title": "",
+            "scene": "patterns",
+            "id": "content-1988ca2a-79bd-434c-bee4-680abfb79e29",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-1988ca2a-79bd-434c-bee4-680abfb79e29.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-1988ca2a-79bd-434c-bee4-680abfb79e29.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_1988ca2a_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Light Leaks: Refresh Motion",
+            "title": "",
+            "scene": "patterns",
+            "id": "content-8b631bb5-fa9b-455c-bea5-1a010539a97b",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-8b631bb5-fa9b-455c-bea5-1a010539a97b.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-8b631bb5-fa9b-455c-bea5-1a010539a97b.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_8b631bb5_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Light Leaks: Invigorate Motion",
+            "title": "",
+            "scene": "patterns",
+            "id": "content-fc1b76f6-4948-4076-9264-3923644ba291",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-fc1b76f6-4948-4076-9264-3923644ba291.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-fc1b76f6-4948-4076-9264-3923644ba291.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_fc1b76f6_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Light Leaks: Focus Motion",
+            "title": "",
+            "scene": "patterns",
+            "id": "content-eab433cf-10cb-4adb-9f07-2dca2f8ebb6e",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-eab433cf-10cb-4adb-9f07-2dca2f8ebb6e.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-eab433cf-10cb-4adb-9f07-2dca2f8ebb6e.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_eab433cf_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Light Leaks: Bliss Motion",
+            "title": "",
+            "scene": "patterns",
+            "id": "content-6bbf7359-01d8-44ac-bb21-98a70a5917cb",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-6bbf7359-01d8-44ac-bb21-98a70a5917cb.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-6bbf7359-01d8-44ac-bb21-98a70a5917cb.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_6bbf7359_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Coastal White Cliffs",
+            "title": "",
+            "scene": "nature",
+            "id": "content-7b30a2e7-f8f6-4b74-9334-8480025c855c",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-7b30a2e7-f8f6-4b74-9334-8480025c855c.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-7b30a2e7-f8f6-4b74-9334-8480025c855c.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_7b30a2e7_0"
+            }
+        },
+        {
+            "timeOfDay": "sunset",
+            "accessibilityLabel": "Cloudy Mountain Sunset",
+            "title": "",
+            "scene": "nature",
+            "id": "content-0337ea90-e015-4a9a-84cc-a34e968a1d10",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-0337ea90-e015-4a9a-84cc-a34e968a1d10.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-0337ea90-e015-4a9a-84cc-a34e968a1d10.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_0337ea90_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Waterfall In The Forest",
+            "title": "",
+            "scene": "nature",
+            "id": "content-375f9f99-1a78-44f7-8563-cf370a252896",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-375f9f99-1a78-44f7-8563-cf370a252896.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-375f9f99-1a78-44f7-8563-cf370a252896.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_375f9f99_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Swaying Green Leaves",
+            "title": "",
+            "scene": "nature",
+            "id": "content-695f5f09-1d34-43ef-bbcd-9e637b8fbfe2",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-695f5f09-1d34-43ef-bbcd-9e637b8fbfe2.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-695f5f09-1d34-43ef-bbcd-9e637b8fbfe2.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_695f5f09_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Smokey Lava Field",
+            "title": "",
+            "scene": "nature",
+            "id": "content-b6efb9f4-7489-4d53-a243-03f8e1c22d6f",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-b6efb9f4-7489-4d53-a243-03f8e1c22d6f.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-b6efb9f4-7489-4d53-a243-03f8e1c22d6f.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_b6efb9f4_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Rocky Mountainscape",
+            "title": "",
+            "scene": "nature",
+            "id": "content-9fdd7289-060c-47ab-8bd5-0fe657f1a50c",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-9fdd7289-060c-47ab-8bd5-0fe657f1a50c.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-9fdd7289-060c-47ab-8bd5-0fe657f1a50c.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_9fdd7289_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Lava River",
+            "title": "",
+            "scene": "nature",
+            "id": "content-a741d464-cc97-443d-93c5-2597cc482fa7",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-a741d464-cc97-443d-93c5-2597cc482fa7.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-a741d464-cc97-443d-93c5-2597cc482fa7.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_a741d464_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Ice Field",
+            "title": "",
+            "scene": "nature",
+            "id": "content-cee0c4ce-e264-4b34-9340-40fa6292ac59",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-cee0c4ce-e264-4b34-9340-40fa6292ac59.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-cee0c4ce-e264-4b34-9340-40fa6292ac59.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_cee0c4ce_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Geometric Waterfall",
+            "title": "",
+            "scene": "nature",
+            "id": "content-5109df9c-c9dd-417a-b682-24e3e6edc3e5",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-5109df9c-c9dd-417a-b682-24e3e6edc3e5.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-5109df9c-c9dd-417a-b682-24e3e6edc3e5.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_5109df9c_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Forest Stream",
+            "title": "",
+            "scene": "nature",
+            "id": "content-0d31b9ce-c733-4089-9257-ba8234b6eef2",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-0d31b9ce-c733-4089-9257-ba8234b6eef2.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-0d31b9ce-c733-4089-9257-ba8234b6eef2.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_0d31b9ce_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Cloud Covered Mountain",
+            "title": "",
+            "scene": "nature",
+            "id": "content-07a65dc6-ccc9-458d-8d35-d6e3079a9496",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-07a65dc6-ccc9-458d-8d35-d6e3079a9496.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-07a65dc6-ccc9-458d-8d35-d6e3079a9496.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_07a65dc6_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Snow Flurry by the River",
+            "title": "",
+            "scene": "nature",
+            "id": "content-5cd28834-7c08-40fa-8660-6ce892e45a8d",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-5cd28834-7c08-40fa-8660-6ce892e45a8d.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-5cd28834-7c08-40fa-8660-6ce892e45a8d.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_5cd28834_0"
+            }
+        },
+        {
+            "timeOfDay": "sunset",
+            "accessibilityLabel": "Sunset Beach Bonfire",
+            "title": "",
+            "scene": "fire",
+            "id": "content-797f3ba6-8913-4215-bdec-29c3ef3be88c",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-797f3ba6-8913-4215-bdec-29c3ef3be88c.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-797f3ba6-8913-4215-bdec-29c3ef3be88c.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_797f3ba6_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Peaceful Snowy Afternoon",
+            "title": "",
+            "scene": "nature",
+            "id": "content-85922aa7-18a3-4b58-8d8c-4b530070c353",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-85922aa7-18a3-4b58-8d8c-4b530070c353.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-85922aa7-18a3-4b58-8d8c-4b530070c353.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_85922aa7_0"
+            }
+        },
+        {
+            "timeOfDay": "night",
+            "accessibilityLabel": "Sparks Rising",
+            "title": "",
+            "scene": "fire",
+            "id": "content-8bce100d-9817-420c-b535-5cdd631ec5a9",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-8bce100d-9817-420c-b535-5cdd631ec5a9.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-8bce100d-9817-420c-b535-5cdd631ec5a9.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_8bce100d_0"
+            }
+        },
+        {
+            "timeOfDay": "night",
+            "accessibilityLabel": "Cozy Evening Fire",
+            "title": "",
+            "scene": "fire",
+            "id": "content-df92b4e1-0409-4a57-9ed8-fa63a8c2c597",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-df92b4e1-0409-4a57-9ed8-fa63a8c2c597.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-df92b4e1-0409-4a57-9ed8-fa63a8c2c597.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_df92b4e1_0"
+            }
+        },
+        {
+            "timeOfDay": "night",
+            "accessibilityLabel": "Calm Fireplace",
+            "title": "",
+            "scene": "fire",
+            "id": "content-f440e359-8b39-48e3-b9b2-c666bc270e27",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-f440e359-8b39-48e3-b9b2-c666bc270e27.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-f440e359-8b39-48e3-b9b2-c666bc270e27.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_f440e359_0"
+            }
+        },
+        {
+            "timeOfDay": "sunset",
+            "accessibilityLabel": "Polar Sunset",
+            "title": "",
+            "scene": "nature",
+            "id": "content-f5e21abc-a775-4d9d-bb07-2983787a1a10",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-f5e21abc-a775-4d9d-bb07-2983787a1a10.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-f5e21abc-a775-4d9d-bb07-2983787a1a10.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_f5e21abc_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Windy Mountain Top",
+            "title": "",
+            "scene": "nature",
+            "id": "content-d22ed373-a23c-416d-b856-9d3848275279",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-d22ed373-a23c-416d-b856-9d3848275279.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-d22ed373-a23c-416d-b856-9d3848275279.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_d22ed373_0"
+            }
+        },
+        {
+            "timeOfDay": "sunset",
+            "accessibilityLabel": "Vibrant Sunset",
+            "title": "",
+            "scene": "nature",
+            "id": "content-cbea0741-c4b1-4613-b339-2b2d9049f3aa",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-cbea0741-c4b1-4613-b339-2b2d9049f3aa.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-cbea0741-c4b1-4613-b339-2b2d9049f3aa.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_cbea0741_0"
+            }
+        },
+        {
+            "timeOfDay": "sunrise",
+            "accessibilityLabel": "Sunrise Over Water",
+            "title": "",
+            "scene": "nature",
+            "id": "content-9956ed96-db87-4283-b6df-a5982dcdd9b2",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-9956ed96-db87-4283-b6df-a5982dcdd9b2.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-9956ed96-db87-4283-b6df-a5982dcdd9b2.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_9956ed96_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Sunny Blue Sky",
+            "title": "",
+            "scene": "nature",
+            "id": "content-ab4b56de-5bbe-4475-91ba-daaf63aca172",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-ab4b56de-5bbe-4475-91ba-daaf63aca172.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-ab4b56de-5bbe-4475-91ba-daaf63aca172.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_ab4b56de_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Snowy River",
+            "title": "",
+            "scene": "nature",
+            "id": "content-8d28ff8d-e91b-47d4-8b8d-792444ea92da",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-8d28ff8d-e91b-47d4-8b8d-792444ea92da.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-8d28ff8d-e91b-47d4-8b8d-792444ea92da.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_8d28ff8d_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Sand Dunes",
+            "title": "",
+            "scene": "nature",
+            "id": "content-5f937efd-3e34-4947-86f9-9161b0a2238d",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-5f937efd-3e34-4947-86f9-9161b0a2238d.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-5f937efd-3e34-4947-86f9-9161b0a2238d.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_5f937efd_0"
+            }
+        },
+        {
+            "timeOfDay": "sunrise",
+            "accessibilityLabel": "Rocky Mountain Sunrise",
+            "title": "",
+            "scene": "nature",
+            "id": "content-1ce566be-9002-4143-ac65-d90f307a4ab8",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-1ce566be-9002-4143-ac65-d90f307a4ab8.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-1ce566be-9002-4143-ac65-d90f307a4ab8.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_1ce566be_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Mountain River",
+            "title": "",
+            "scene": "nature",
+            "id": "content-fe8f3976-fcfa-405e-8d5c-286f57df7e74",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-fe8f3976-fcfa-405e-8d5c-286f57df7e74.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-fe8f3976-fcfa-405e-8d5c-286f57df7e74.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_fe8f3976_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Misty River",
+            "title": "",
+            "scene": "nature",
+            "id": "content-c0055cd6-1b36-459d-8d79-b6ac7a892fcf",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-c0055cd6-1b36-459d-8d79-b6ac7a892fcf.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-c0055cd6-1b36-459d-8d79-b6ac7a892fcf.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_c0055cd6_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Lavender Fields Motion",
+            "title": "",
+            "scene": "nature",
+            "id": "content-a5448b6c-0a36-4c23-baed-9cd106f2d71e",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-a5448b6c-0a36-4c23-baed-9cd106f2d71e.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-a5448b6c-0a36-4c23-baed-9cd106f2d71e.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_a5448b6c_0"
+            }
+        },
+        {
+            "timeOfDay": "sunset",
+            "accessibilityLabel": "Gentle Moments",
+            "title": "",
+            "scene": "nature",
+            "id": "content-b69c91bf-9b03-4697-b3e8-23be15b75afc",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-b69c91bf-9b03-4697-b3e8-23be15b75afc.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-b69c91bf-9b03-4697-b3e8-23be15b75afc.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_b69c91bf_0"
+            }
+        },
+        {
+            "timeOfDay": "night",
+            "accessibilityLabel": "Aurora Borealis",
+            "title": "",
+            "scene": "nature",
+            "id": "content-0c7e91c9-bec7-453b-9163-cd9605186157",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-0c7e91c9-bec7-453b-9163-cd9605186157.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-0c7e91c9-bec7-453b-9163-cd9605186157.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_0c7e91c9_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Turquoise Coast",
+            "title": "",
+            "scene": "beach",
+            "id": "content-77793fbb-1315-41ca-9b66-0eb92048ea17",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-77793fbb-1315-41ca-9b66-0eb92048ea17.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-77793fbb-1315-41ca-9b66-0eb92048ea17.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_77793fbb_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Sponge Coral",
+            "title": "",
+            "scene": "sea",
+            "id": "content-e72ec070-a9ee-4a8b-9845-d5d0525e9347",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-e72ec070-a9ee-4a8b-9845-d5d0525e9347.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-e72ec070-a9ee-4a8b-9845-d5d0525e9347.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_e72ec070_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Siamese Fighting Fish",
+            "title": "",
+            "scene": "sea",
+            "id": "content-3fb8f0dc-83e9-43d8-a500-d95364e60fa4",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-3fb8f0dc-83e9-43d8-a500-d95364e60fa4.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-3fb8f0dc-83e9-43d8-a500-d95364e60fa4.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_3fb8f0dc_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Sea Anemone",
+            "title": "",
+            "scene": "sea",
+            "id": "content-902bec1a-d887-4b15-b119-1ad179910b44",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-902bec1a-d887-4b15-b119-1ad179910b44.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-902bec1a-d887-4b15-b119-1ad179910b44.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_902bec1a_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Rocky Sea",
+            "title": "",
+            "scene": "sea",
+            "id": "content-d74dea5b-648d-47c2-abc0-ec0876c2eb27",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-d74dea5b-648d-47c2-abc0-ec0876c2eb27.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-d74dea5b-648d-47c2-abc0-ec0876c2eb27.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_d74dea5b_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "The Oculus Transportation Hub",
+            "title": "",
+            "scene": "city",
+            "id": "content-0e2c8ff3-1f28-4c59-bc08-9d813e695100",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-0e2c8ff3-1f28-4c59-bc08-9d813e695100.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-0e2c8ff3-1f28-4c59-bc08-9d813e695100.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_0e2c8ff3_0"
+            }
+        },
+        {
+            "timeOfDay": "sunset",
+            "accessibilityLabel": "Sunset at the Sydney Opera House",
+            "title": "",
+            "scene": "city",
+            "id": "content-0d9639cb-46b1-44b1-952b-abd80507f0b5",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-0d9639cb-46b1-44b1-952b-abd80507f0b5.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-0d9639cb-46b1-44b1-952b-abd80507f0b5.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_0d9639cb_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Sunny Afternoon in Florence, Italy",
+            "title": "",
+            "scene": "city",
+            "id": "content-832de54b-ef9b-469f-bf15-459ab668d1ca",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-832de54b-ef9b-469f-bf15-459ab668d1ca.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-832de54b-ef9b-469f-bf15-459ab668d1ca.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_832de54b_0"
+            }
+        },
+        {
+            "timeOfDay": "night",
+            "accessibilityLabel": "Neon City",
+            "title": "",
+            "scene": "city",
+            "id": "content-8cc628a1-1f11-43aa-92a4-8d3026a53272",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-8cc628a1-1f11-43aa-92a4-8d3026a53272.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-8cc628a1-1f11-43aa-92a4-8d3026a53272.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_8cc628a1_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Clouds Over The Golden Gate Bridge",
+            "title": "",
+            "scene": "city",
+            "id": "content-dc50fb3c-701a-4c6b-b3e0-e8f82d8b5142",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-dc50fb3c-701a-4c6b-b3e0-e8f82d8b5142.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-dc50fb3c-701a-4c6b-b3e0-e8f82d8b5142.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_dc50fb3c_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Bay Bridge over Treasure Island",
+            "title": "",
+            "scene": "city",
+            "id": "content-cef6e713-0c1b-4eaa-bb5b-21f156046711",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-cef6e713-0c1b-4eaa-bb5b-21f156046711.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-cef6e713-0c1b-4eaa-bb5b-21f156046711.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_cef6e713_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Spinner Dolphins",
+            "title": "",
+            "scene": "sea",
+            "id": "content-5a9b48bd-f1ba-48d7-a630-5df8345ce488",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-5a9b48bd-f1ba-48d7-a630-5df8345ce488.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-5a9b48bd-f1ba-48d7-a630-5df8345ce488.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_5a9b48bd_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Faroe Islands",
+            "title": "",
+            "scene": "nature",
+            "id": "content-e9e7e61e-5ade-4164-95b7-68a0a4e570c2",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-e9e7e61e-5ade-4164-95b7-68a0a4e570c2.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-e9e7e61e-5ade-4164-95b7-68a0a4e570c2.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_e9e7e61e_0"
+            }
+        },
+        {
+            "timeOfDay": "night",
+            "accessibilityLabel": "Shooting Stars Time-lapse",
+            "title": "",
+            "scene": "space",
+            "id": "content-d4f623e8-d559-4993-b943-cc849024939b",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-d4f623e8-d559-4993-b943-cc849024939b.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-d4f623e8-d559-4993-b943-cc849024939b.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_d4f623e8_0"
+            }
+        },
+        {
+            "timeOfDay": "night",
+            "accessibilityLabel": "Planet Earth",
+            "title": "",
+            "scene": "space",
+            "id": "content-a5ba1bdf-afc1-4066-9803-098c31237296",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-a5ba1bdf-afc1-4066-9803-098c31237296.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-a5ba1bdf-afc1-4066-9803-098c31237296.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_a5ba1bdf_0"
+            }
+        },
+        {
+            "timeOfDay": "night",
+            "accessibilityLabel": "Night Sky Time-lapse",
+            "title": "",
+            "scene": "space",
+            "id": "content-ca8346df-646d-47e1-b997-e0c68785800f",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-ca8346df-646d-47e1-b997-e0c68785800f.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-ca8346df-646d-47e1-b997-e0c68785800f.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_ca8346df_0"
+            }
+        },
+        {
+            "timeOfDay": "night",
+            "accessibilityLabel": "Galaxy Time-lapse",
+            "title": "",
+            "scene": "space",
+            "id": "content-41afee51-85ba-48b2-93da-21fd5a2d165d",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-41afee51-85ba-48b2-93da-21fd5a2d165d.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-41afee51-85ba-48b2-93da-21fd5a2d165d.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_41afee51_0"
+            }
+        },
+        {
+            "timeOfDay": "night",
+            "accessibilityLabel": "Earth Meets Sky Time-lapse",
+            "title": "",
+            "scene": "space",
+            "id": "content-0a1d2549-ab74-4f18-a9ed-b0b9cfa031ff",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-0a1d2549-ab74-4f18-a9ed-b0b9cfa031ff.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-0a1d2549-ab74-4f18-a9ed-b0b9cfa031ff.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_0a1d2549_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Secrets of the Blue Lagoon",
+            "title": "",
+            "scene": "beach",
+            "id": "content-beb14189-908d-47ae-ac79-81e5bb7ec058",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-beb14189-908d-47ae-ac79-81e5bb7ec058.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-beb14189-908d-47ae-ac79-81e5bb7ec058.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_beb14189_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Shades of Blue",
+            "title": "",
+            "scene": "sea",
+            "id": "content-cbecf066-e2ba-4060-ab69-ca9e48bc9ea8",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-cbecf066-e2ba-4060-ab69-ca9e48bc9ea8.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-cbecf066-e2ba-4060-ab69-ca9e48bc9ea8.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_cbecf066_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Sail Away",
+            "title": "",
+            "scene": "sea",
+            "id": "content-76341ff6-c95f-4f4e-997e-f9b051453acc",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-76341ff6-c95f-4f4e-997e-f9b051453acc.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-76341ff6-c95f-4f4e-997e-f9b051453acc.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_76341ff6_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Tubuai Island Reef",
+            "title": "",
+            "scene": "beach",
+            "id": "content-9d0c1a12-6015-426c-b987-36816da9cf10",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-9d0c1a12-6015-426c-b987-36816da9cf10.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-9d0c1a12-6015-426c-b987-36816da9cf10.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_9d0c1a12_0"
+            }
+        },
+        {
+            "timeOfDay": "sunset",
+            "accessibilityLabel": "Sunset on Paradice",
+            "title": "",
+            "scene": "beach",
+            "id": "content-55666b84-8a6c-4a5e-b16a-b3408235482e",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-55666b84-8a6c-4a5e-b16a-b3408235482e.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-55666b84-8a6c-4a5e-b16a-b3408235482e.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_55666b84_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Clouds Over Paradise",
+            "title": "",
+            "scene": "sea",
+            "id": "content-97c9b318-9434-406b-b281-7ff831049c17",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-97c9b318-9434-406b-b281-7ff831049c17.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-97c9b318-9434-406b-b281-7ff831049c17.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_97c9b318_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Blue Lagoon Treasures",
+            "title": "",
+            "scene": "beach",
+            "id": "content-e3353119-167f-40c3-8645-0fb2ed9ffca8",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-e3353119-167f-40c3-8645-0fb2ed9ffca8.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-e3353119-167f-40c3-8645-0fb2ed9ffca8.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_e3353119_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Beaches and Palms",
+            "title": "",
+            "scene": "beach",
+            "id": "content-986d3340-26e2-46ca-b52b-912b7b6bb027",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-986d3340-26e2-46ca-b52b-912b7b6bb027.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-986d3340-26e2-46ca-b52b-912b7b6bb027.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_986d3340_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Fish Friends",
+            "title": "",
+            "scene": "sea",
+            "id": "content-6535b0b3-55ea-4250-831c-c34102bc5899",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-6535b0b3-55ea-4250-831c-c34102bc5899.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-6535b0b3-55ea-4250-831c-c34102bc5899.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_6535b0b3_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Deep Blue School",
+            "title": "",
+            "scene": "sea",
+            "id": "content-967620f7-6661-4b06-a26d-d0c91e3b9f62",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-967620f7-6661-4b06-a26d-d0c91e3b9f62.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-967620f7-6661-4b06-a26d-d0c91e3b9f62.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_967620f7_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Colours of the Reef",
+            "title": "",
+            "scene": "sea",
+            "id": "content-f4c18f5f-a428-4d52-908d-1b051409dc37",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-f4c18f5f-a428-4d52-908d-1b051409dc37.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-f4c18f5f-a428-4d52-908d-1b051409dc37.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_f4c18f5f_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "School Over Reef",
+            "title": "",
+            "scene": "sea",
+            "id": "content-694536c5-cfa1-494e-9115-af33d8ea8a7b",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-694536c5-cfa1-494e-9115-af33d8ea8a7b.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-694536c5-cfa1-494e-9115-af33d8ea8a7b.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_694536c5_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Swimming in Formation",
+            "title": "",
+            "scene": "sea",
+            "id": "content-b2d12176-31f5-43fb-b212-9e903e56a073",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-b2d12176-31f5-43fb-b212-9e903e56a073.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-b2d12176-31f5-43fb-b212-9e903e56a073.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_b2d12176_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Whale Play",
+            "title": "",
+            "scene": "sea",
+            "id": "content-6914c965-d38e-4c8a-a264-d58bde4344a4",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-6914c965-d38e-4c8a-a264-d58bde4344a4.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-6914c965-d38e-4c8a-a264-d58bde4344a4.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_6914c965_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Shark Park",
+            "title": "",
+            "scene": "sea",
+            "id": "content-b95c5819-3fb2-401a-b7fa-5c10178d6c80",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-b95c5819-3fb2-401a-b7fa-5c10178d6c80.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-b95c5819-3fb2-401a-b7fa-5c10178d6c80.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_b95c5819_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Ball of Fish",
+            "title": "",
+            "scene": "sea",
+            "id": "content-187d4dfb-f958-4c96-8a17-5fea18fd2a1a",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-187d4dfb-f958-4c96-8a17-5fea18fd2a1a.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-187d4dfb-f958-4c96-8a17-5fea18fd2a1a.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_187d4dfb_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Ice Sculptures",
+            "title": "",
+            "scene": "nature",
+            "id": "content-43e0df36-aa8a-4e02-b0db-c1ad2e3ca235",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-43e0df36-aa8a-4e02-b0db-c1ad2e3ca235.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-43e0df36-aa8a-4e02-b0db-c1ad2e3ca235.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_43e0df36_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Polar Contrast",
+            "title": "",
+            "scene": "nature",
+            "id": "content-fa701257-7ac8-4b08-8bc3-4e27b319195f",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-fa701257-7ac8-4b08-8bc3-4e27b319195f.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-fa701257-7ac8-4b08-8bc3-4e27b319195f.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_fa701257_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Sculpted By Nature",
+            "title": "",
+            "scene": "nature",
+            "id": "content-87823c4e-9193-4c2e-b24e-0cf58378e851",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-87823c4e-9193-4c2e-b24e-0cf58378e851.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-87823c4e-9193-4c2e-b24e-0cf58378e851.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_87823c4e_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Frozen Planet",
+            "title": "",
+            "scene": "nature",
+            "id": "content-50333ef8-8c98-4dd5-84d6-9fd77a1e09c0",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-50333ef8-8c98-4dd5-84d6-9fd77a1e09c0.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-50333ef8-8c98-4dd5-84d6-9fd77a1e09c0.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_50333ef8_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Penguin Paradise",
+            "title": "",
+            "scene": "nature",
+            "id": "content-d02476e8-e076-49d3-ad6e-ffb04959a804",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-d02476e8-e076-49d3-ad6e-ffb04959a804.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-d02476e8-e076-49d3-ad6e-ffb04959a804.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_d02476e8_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Rocky River Stream in Autumn",
+            "title": "",
+            "scene": "nature",
+            "id": "content-0df95f0c-3359-40af-898c-8cab1506fda7",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-0df95f0c-3359-40af-898c-8cab1506fda7.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-0df95f0c-3359-40af-898c-8cab1506fda7.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_0df95f0c_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Clouds Over Lake in Autumn",
+            "title": "",
+            "scene": "nature",
+            "id": "content-9fbde600-06d1-4aa1-bd17-fceb06061224",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-9fbde600-06d1-4aa1-bd17-fceb06061224.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-9fbde600-06d1-4aa1-bd17-fceb06061224.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_9fbde600_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Lake Reflections",
+            "title": "",
+            "scene": "nature",
+            "id": "content-d7bb57b0-c368-4121-a0e0-d078eac1d593",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-d7bb57b0-c368-4121-a0e0-d078eac1d593.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-d7bb57b0-c368-4121-a0e0-d078eac1d593.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_d7bb57b0_0"
+            }
+        },
+        {
+            "timeOfDay": "sunrise",
+            "accessibilityLabel": "Morning Fog on Autumn Lake",
+            "title": "",
+            "scene": "nature",
+            "id": "content-f3a802e3-06d1-49ea-8c23-765d7cd2d48e",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-f3a802e3-06d1-49ea-8c23-765d7cd2d48e.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-f3a802e3-06d1-49ea-8c23-765d7cd2d48e.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_f3a802e3_0"
+            }
+        },
+        {
+            "timeOfDay": "sunrise",
+            "accessibilityLabel": "Tropical Island Ocean Sunrise",
+            "title": "",
+            "scene": "beach",
+            "id": "content-c0d0e096-6543-43dd-bb8a-ccfc32559a18",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-c0d0e096-6543-43dd-bb8a-ccfc32559a18.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-c0d0e096-6543-43dd-bb8a-ccfc32559a18.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_c0d0e096_0"
+            }
+        },
+        {
+            "timeOfDay": "day",
+            "accessibilityLabel": "Summer Poppies in a Field",
+            "title": "",
+            "scene": "nature",
+            "id": "content-b3976edd-7ac1-4422-91d0-d12e70cf13cc",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-b3976edd-7ac1-4422-91d0-d12e70cf13cc.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-b3976edd-7ac1-4422-91d0-d12e70cf13cc.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_b3976edd_0"
+            }
+        },
+        {
+            "timeOfDay": "sunset",
+            "accessibilityLabel": "Mountain Lake",
+            "title": "",
+            "scene": "nature",
+            "id": "content-c22a9f55-d2df-44b3-9502-58fd5bffe911",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-c22a9f55-d2df-44b3-9502-58fd5bffe911.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-c22a9f55-d2df-44b3-9502-58fd5bffe911.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_c22a9f55_0"
+            }
+        },
+        {
+            "timeOfDay": "sunrise",
+            "accessibilityLabel": "Summer sunrise Over River",
+            "title": "",
+            "scene": "nature",
+            "id": "content-a1c891c6-5ec2-4d05-b545-0d90503f82dc",
+            "url-4K-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/UHD/content-a1c891c6-5ec2-4d05-b545-0d90503f82dc.mp4",
+            "url-1080-SDR": "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-a1c891c6-5ec2-4d05-b545-0d90503f82dc.mp4",
+            "pointsOfInterest": {
+                "0": "fireos8_a1c891c6_0"
+            }
+        }
+    ]
 }
