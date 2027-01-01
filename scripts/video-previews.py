@@ -1,5 +1,4 @@
 from moviepy.video.io.VideoFileClip import VideoFileClip
-from moviepy.video.io.ffmpeg_writer import FFMPEG_VideoWriter
 from moviepy.video.fx.resize import resize
 from joblib import Parallel, delayed
 import json
